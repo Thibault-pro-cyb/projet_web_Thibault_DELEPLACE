@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panier - Cyberpunk 2077</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html"><img src="assets/img/logo.png" alt="Cyberpunk 2077" class="logo"></a>
+            </div>
+            <div class="nav-search">
+                <input type="text" placeholder="Rechercher un article...">
+                <button class="search-btn">🔍</button>
+            </div>
+            <div class="nav-links">
+                <a href="login.html">Bonjour, identifiez-vous</a>
+                <a href="orders.html">Retours et commandes</a>
+                <a href="cart.html">Panier</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-content">
+            <h1>Votre panier</h1>
+            <p>Contenu du panier (simulation).</p>
+            <div class="cart-item">
+                <p>Cyberpunk 2077 - 49,99 €</p>
+                <label for="quantity">Quantité :</label>
+                <input type="number" id="quantity" value="1" min="1" style="width: 60px;">
+            </div>
+            <p><strong>Total : 49,99 €</strong></p>
+            <button class="btn-add" onclick="alert('Passer la commande (pour de faux)')">Passer la commande</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 - Tous droits réservés.</p>
+    </footer>
+</body>
+</html>

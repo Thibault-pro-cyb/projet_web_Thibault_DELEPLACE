@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retours et commandes - Cyberpunk 2077</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html"><img src="assets/img/logo.png" alt="Cyberpunk 2077" class="logo"></a>
+            </div>
+            <div class="nav-search">
+                <input type="text" placeholder="Rechercher un article...">
+                <button class="search-btn">🔍</button>
+            </div>
+            <div class="nav-links">
+                <a href="login.html">Bonjour, identifiez-vous</a>
+                <a href="orders.html">Retours et commandes</a>
+                <a href="cart.html">Panier</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-content">
+            <h1>Vos commandes</h1>
+            <p>Suivez vos retours et commandes.</p>
+            
+            <div class="order-search">
+                <label for="orderId">Numéro de commande :</label>
+                <input type="text" id="orderId" placeholder="Ex: 123-4567890">
+                <button onclick="alert('Recherche')">Rechercher</button>
+            </div>
+
+            <ul>
+                <li>Commande #12345 - Cyberpunk 2077 - 49,99 € - Livrée</li>
+                <li>Commande #67890 - Cyberpunk 2077 Édition Collector - 129,99 € - En cours</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 - Tous droits réservés.</p>
+    </footer>
+</body>
+</html>

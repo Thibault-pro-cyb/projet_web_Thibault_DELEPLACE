@@ -1,0 +1,414 @@
+/* style.css - Inspiré d'Amazon */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Header Amazon */
+.navbar {
+    background-color: #131921;
+    color: white;
+    padding: 10px 20px;
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.nav-logo .logo {
+    height: 40px;
+    width: auto;
+}
+
+.nav-search {
+    display: flex;
+    flex: 1;
+    margin: 0 20px;
+}
+
+.nav-search input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 4px 0 0 4px;
+    font-size: 1rem;
+}
+
+.nav-search .search-btn {
+    background-color: #febd69;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 0.9rem;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* Main */
+main {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* Section produit */
+.product-container {
+    display: flex;
+    gap: 40px;
+    background: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 40px;
+}
+
+.product-image img {
+    max-width: 300px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.product-details h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 1.8rem;
+    color: #B12704;
+    margin-bottom: 15px;
+}
+
+.description {
+    line-height: 1.6;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+.btn-add {
+    background-color: #ffd814;
+    border: 1px solid #fcd200;
+    padding: 12px 30px;
+    font-size: 1.2rem;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-add:hover {
+    background-color: #f7ca00;
+}
+
+/* Vidéo */
+.video-section {
+    margin-bottom: 40px;
+}
+
+.video-section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #131921;
+    padding-bottom: 5px;
+}
+
+.video-wrapper {
+    background: #f3f3f3;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.video-controls {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+.video-controls button {
+    background-color: #131921;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.video-controls button:hover {
+    background-color: #1a2a3a;
+}
+
+/* Galerie */
+.gallery {
+    margin-bottom: 40px;
+}
+
+.gallery h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #131921;
+    padding-bottom: 5px;
+}
+
+.gallery-container {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.gallery-item {
+    text-align: center;
+    background: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    width: 250px;
+}
+
+.gallery-item img {
+    max-width: 100%;
+    height: 150px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.gallery-item p {
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background-color: #131921;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+.page-content {
+    background: white;
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin: 40px 0;
+}
+
+.page-content h1 {
+    margin-bottom: 20px;
+    color: #131921;
+}
+
+/* Formulaire de connexion */
+.login-form {
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #111;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #888c8c;
+    border-radius: 4px;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+.form-group input:focus {
+    outline: 2px solid #e77600;
+    border-color: #e77600;
+}
+
+.create-account {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.create-account a {
+    color: #0066c0;
+    text-decoration: none;
+}
+
+.create-account a:hover {
+    text-decoration: underline;
+    color: #c45500;
+}
+
+/* Recherche de commande */
+.order-search {
+    margin: 20px 0;
+    padding: 15px;
+    background-color: #f9f9f9;
+    border-radius: 4px;
+}
+
+.order-search label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.order-search input {
+    padding: 8px;
+    width: 300px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-right: 10px;
+}
+
+.order-search button {
+    padding: 8px 15px;
+    background-color: #131921;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.order-search button:hover {
+    background-color: #1a2a3a;
+}
+
+/* Élément du panier */
+.cart-item {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 4px;
+    margin: 15px 0;
+}
+
+.cart-item label {
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.cart-item input {
+    padding: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .nav-container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .nav-logo {
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .nav-search {
+        margin: 10px 0;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+
+    .nav-links a {
+        margin: 5px 10px;
+    }
+
+    .product-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .product-image img {
+        max-width: 100%;
+    }
+
+    .video-wrapper video {
+        height: auto;
+    }
+
+    .gallery-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .gallery-item {
+        width: 80%;
+    }
+
+    .page-content {
+        margin: 20px 10px;
+        padding: 20px;
+    }
+
+    .order-search input {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .order-search button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-links a {
+        font-size: 0.8rem;
+        margin: 5px 5px;
+    }
+
+    .product-details h1 {
+        font-size: 1.5rem;
+    }
+
+    .price {
+        font-size: 1.5rem;
+    }
+
+    .btn-add {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .video-controls {
+        flex-direction: column;
+    }
+
+    .video-controls button {
+        width: 100%;
+        margin: 5px 0;
+    }
+
+    .gallery-item {
+        width: 100%;
+    }
+
+    .login-form {
+        max-width: 100%;
+    }
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberpunk 2077 - Édition Amazon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- En-tête type Amazon -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <img src="assets/img/logo.png" alt="Cyberpunk 2077" class="logo">
+                </a>
+            </div>
+            <div class="nav-search">
+                <input type="text" placeholder="Rechercher un article...">
+                <button class="search-btn">🔍</button>
+            </div>
+            <div class="nav-links">
+                <a href="login.html">Bonjour, identifiez-vous</a>
+                <a href="orders.html">Retours et commandes</a>
+                <a href="cart.html">Panier</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Section produit -->
+        <section class="product">
+            <div class="product-container">
+                <div class="product-image">
+                    <img src="assets/img/logo.png" alt="Cyberpunk 2077 cover">
+                </div>
+                <div class="product-details">
+                    <h1>Cyberpunk 2077</h1>
+                    <p class="price">49,99 €</p>
+                    <p class="description">
+                        Plongez dans Night City, un futur dystopique où les choix façonnent votre légende. 
+                        Édition standard – Jeu complet.
+                    </p>
+                    <button class="btn-add" id="addToCartBtn">Ajouter au panier</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section vidéo -->
+        <section class="video-section">
+            <h2>Vidéo de présentation</h2>
+            <div class="video-wrapper">
+                <video id="presentationVideo" width="100%" controls>
+                    <source src="assets/video/presentation.mp4" type="video/mp4">
+                    Votre navigateur ne supporte pas la vidéo.
+                </video>
+                <div class="video-controls">
+                    <button id="playBtn">▶ Lecture</button>
+                    <button id="pauseBtn">⏸ Pause</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section galerie des logos -->
+        <section class="gallery">
+            <h2>Les icônes du jeu</h2>
+            <div class="gallery-container">
+                <div class="gallery-item">
+                    <img src="assets/img/logo.png" alt="Logo Cyberpunk 2077">
+                    <p>Logo officiel</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/img/samurai.png" alt="Logo Samurai">
+                    <p>Logo Samurai (Johnny Silverhand)</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pied de page simple -->
+    <footer>
+        <p>&copy; 2025 - Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
