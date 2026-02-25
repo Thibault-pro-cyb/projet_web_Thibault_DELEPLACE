@@ -173,7 +173,7 @@ main {
 
 .gallery-item {
     text-align: center;
-    background: white;
+    background: #bbbbbb;
     padding: 20px;
     border: 1px solid #ddd;
     border-radius: 8px;
